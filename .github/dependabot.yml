@@ -1,6 +1,8 @@
 version: 2
 updates:
   - package-ecosystem: github-actions
+    assignees:
+      - ivan-magda
     directory: /
     schedule:
       interval: weekly
