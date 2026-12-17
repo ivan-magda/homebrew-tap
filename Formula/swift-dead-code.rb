@@ -1,8 +1,8 @@
 class SwiftDeadCode < Formula
   desc "Find and remove dead code in SwiftPM packages and Xcode projects"
   homepage "https://github.com/ivan-magda/swift-dead-code"
-  url "https://github.com/ivan-magda/swift-dead-code/releases/download/0.1.3/swift-dead-code-0.1.3-macos.zip"
-  sha256 "6d711f8e2897a51191b9eea1b127c7811c06e9eab0cb3ba7ec30b7bee2121fc4"
+  url "https://github.com/ivan-magda/swift-dead-code/releases/download/0.1.4/swift-dead-code-0.1.4-macos.zip"
+  sha256 "02067297c2bcb7a2244872ceb801644653ab692113502f63842d1d087ed44bfc"
   license "MIT"
 
   depends_on macos: :sonoma
